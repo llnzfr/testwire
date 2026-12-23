@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "testwire"
+version = "0.1.0"
+description = "Find pytest test files that no GitHub workflow runs."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "llnzfr", email = "263035196+llnzfr@users.noreply.github.com" }]
+keywords = ["pytest", "github-actions", "ci", "tests", "cli", "linter"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Software Development :: Quality Assurance",
+  "Topic :: Software Development :: Testing",
+]
+
+[project.urls]
+Homepage = "https://github.com/llnzfr/testwire"
+Issues = "https://github.com/llnzfr/testwire/issues"
+
+[project.scripts]
+testwire = "testwire.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

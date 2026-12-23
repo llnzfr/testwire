@@ -1,0 +1,6 @@
+- id: testwire
+  name: testwire
+  description: Check that every pytest test file is run by a GitHub workflow.
+  entry: testwire
+  language: python
+  pass_filenames: false
